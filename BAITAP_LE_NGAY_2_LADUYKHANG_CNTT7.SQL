@@ -36,7 +36,7 @@ CREATE TABLE customers(
 -- 3 TÁC GIẢ 
 -- 8 CUỐN SÁCH THUỘC NHIỀU THỂ LOẠI (vĂN HỌC, TRINH THÁM, KỸ NĂNG)
 -- 5 KHÁCH HÀNG
-
+-- -------------------------------------------------------------------
 -- 2) HÃY VIẾT CÂU LỆNH THÊM 1 KHÁCH HÀNG MỚI NHƯNG CÓ EMAIL TRÙNG VỚI 1 KHÁCH HÀNG ĐÃ CÓ TRONG BẢNG. CHẠY THỬ VÀ COMMENT VÀO FILE 
 
 -- ADD 3 AUTHORS 
@@ -77,6 +77,9 @@ INSERT INTO customers (Full_name, Email, Phone, registration_date)
 VALUES 
 ('Khang La', 'laduykhang776353@gmail.com', 0123456789, CURDATE()); 
 
+SELECT * FROM authors;
+SELECT * FROM books;
+SELECT * FROM customers;
 
 -- GIẢI THÍCH
 -- LỖI ERROR: 1062 XẢY RA VÌ CỘT EMAIL ĐÃ ĐƯỢC THIẾT LẬP LÀ UNIQUE
